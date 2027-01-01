@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ShifaPro.API/ShifaPro.API.csproj" />
+    <Project Path="src/ShifaPro.Application/ShifaPro.Application.csproj" />
+    <Project Path="src/ShifaPro.Domain/ShifaPro.Domain.csproj" />
+    <Project Path="src/ShifaPro.Infrastructure/ShifaPro.Infrastructure.csproj" />
+  </Folder>
+</Solution>

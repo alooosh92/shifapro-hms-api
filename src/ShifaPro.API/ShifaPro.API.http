@@ -1,0 +1,11 @@
+@ShifaPro.API_HostAddress = http://localhost:5207
+
+GET {{ShifaPro.API_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{ShifaPro.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
